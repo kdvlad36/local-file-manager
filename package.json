@@ -2,6 +2,7 @@
   "name": "file-transfer-manager",
   "version": "1.0.0",
   "description": "Файловый менеджер для передачи файлов в локальной сети",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
